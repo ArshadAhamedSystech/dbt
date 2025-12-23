@@ -19,3 +19,9 @@ models:
             tests:
                 - unique
                 - not_null
+    - name: gl
+      columns:
+        - name: generalledgercode
+          description: "unique id"
+        - name: GENERALLEDGERNAME
+          description: "Name of the ledger"
